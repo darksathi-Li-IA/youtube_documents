@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://www.youtube.com/@DarkSATHILI" title="Découvrir la chaîne YouTube DarkSATHI LI">
+  <img src="./banniere-darksathi-li.webp" alt="DarkSATHI LI — L’IA pour la spécialité NSI : cours, programmation, algorithmes et projets" width="100%">
+</a>
+
 # DarkSATHI LI
 
 ## Du perceptron aux LLM
