@@ -35,6 +35,7 @@ Les documents suivants sont disponibles dans ce dépôt. Cliquer sur un titre po
 
 | Chapitre | Document PDF | Notions abordées |
 | :---: | --- | --- |
+| 00 | [Introduction](DarkSATHI_LI_00_Article_Quatre_Approches.pdf) | Les quatre approches de l’intelligence artificielle |
 | 01 | [Le perceptron](DarkSATHI_LI_01_Article_Perceptron.pdf) | Neurone artificiel, poids, biais, fonction d'activation, classification |
 | 02 | [Le problème XOR](DarkSATHI_LI_02_Article_XOR.pdf) | OU exclusif, limites du perceptron, non-linéarité, réseau à couche cachée |
 
