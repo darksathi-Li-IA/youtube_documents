@@ -47,7 +47,7 @@ La collection est organisée de manière à construire les connaissances étape 
 
 | Étape | Thème | Objectif |
 | :---: | --- | --- |
-| 00 | Introduction | les quatre conceptions de l’intelligence artificielle distinguées par Stuart Russell et Peter Norvig.|
+| 00 | Introduction | Les quatre conceptions de l’intelligence artificielle distinguées par Stuart Russell et Peter Norvig.|
 | 01 | Perceptron | Comprendre le calcul et la décision d'un neurone artificiel. |
 | 02 | XOR et non-linéarité | Identifier les limites d'un modèle linéaire et comprendre l'intérêt des couches cachées. |
 | 03 | Fonction de perte et descente de gradient | Mesurer l'erreur et comprendre comment ajuster les paramètres. |
